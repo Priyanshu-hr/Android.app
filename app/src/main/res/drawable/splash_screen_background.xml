@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:opacity="opaque">
+    <item android:drawable="@color/colorAccent" />
+    <item
+        android:width="384px"
+        android:height="384px"
+        android:drawable="@drawable/ic_find_in_page_black_24dp_white"
+        android:gravity="center" />
+</layer-list>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.android.lostandfound">
+
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_find_in_page_black_24dp"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_find_in_page_black_24dp"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name="com.android.lostandfound.info.InfoActivity" />
+        <activity android:name="com.android.lostandfound.user.UserProfileActivity" />
+        <activity android:name="com.android.lostandfound.addItem.AddItemActivity" />
+        <activity android:name="com.android.lostandfound.user.LoginActivity" />
+        <activity android:name="com.android.lostandfound.user.RegisterActivity" />
+        <activity
+            android:name="com.android.lostandfound.splash.SplashActivity"
+            android:theme="@style/SplashScreenTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name="com.android.lostandfound.home.HomeActivity" />
+    </application>
+
+</manifest>

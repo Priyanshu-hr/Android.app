@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Lost &amp; Found</string>
+    <string name="item_name">Item Name</string>
+    <string name="description">Description</string>
+    <string name="sunday">Sunday</string>
+    <string name="_25_june">25 June</string>
+    <string name="_04_30_pm">04:30 PM</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="register">Register</string>
+    <string name="update_profile">Update Profile</string>
+    <string name="login">Login</string>
+    <string name="forgot_password">[ Forgot Password ]</string>
+    <string name="new_user_register">[ New User Register ]</string>
+    <string name="lost_amp_found"><![CDATA[Lost & Found]]></string>
+    <string name="find_your_lost_items_n_help_someone_finding_lost_item">! Find Your Lost Items !\n! Help Someone Finding Lost Item !</string>
+    <string name="item_description">Item Description</string>
+    <string name="location">Location</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time</string>
+    <string name="add_item">Add Item</string>
+    <string name="enter_otp">Enter OTP</string>
+    <string name="submit">Submit</string>
+</resources>
